@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="theme-color" content="#89C249">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MasterTao pet project</title>
+    <link rel=" shortcut icon" href="./assets/img/favicon.svg">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/hamburgers.css">
+    <link rel="stylesheet" href="./assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./assets/css/nice-select2.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="logo" href="index.html">
+      <picture>
+          <source media="(min-width: 992px)" srcset="./assets/img/logo.svg">
+          <img src="./assets/img/logo-mobile.svg"  class="img-fluid" alt="logo">
+      </picture>
+            </a>
+                <button class="navbar-toggler hamburger hamburger--collapse" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="hamburger-box">
+                      <span class="hamburger-inner"></span>
+                    </span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav w-100 justify-content-between mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#calculation">Prices and terms</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#services">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About the company</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacts">Contacts</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#calculation">Register the cargo</a>
+                        </li>
+                    </ul>
+                    <a href="#calculation" class="btn btn-primary">Leave a request</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="wrapper home">
+        <section class="swiper swiper-banner">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide" style="background-image: url(./assets/img/banner-1.png);">
+                    <div class="container">
+                        <h1 class="banner-title">Direct CARGO from China</h1>
+                        <h5 class="banner-description">We deliver any cargo from China at a fair price</h5>
+                        <a href="#calculation" class="btn btn-primary btn-lg">Calculate cost<img src="./assets/img/icon-arrow-left.svg" alt="icon-arrow"></a>
+                    </div>
+                </div>
+                <div class="swiper-slide" style="background-image: url(./assets/img/banner-2.png);">
+                    <div class="container">
+                        <h2 class="banner-title">Buying goods from TaoBao, 1688</h2>
+                        <h5 class="banner-description">Purchase and delivery of goods from Chinese trading platforms.</h5>
+                        <a href="#calculation" class="btn btn-primary btn-lg">Leave a request<img src="./assets/img/icon-arrow-left.svg" alt="icon-arrow"></a>
+                    </div>
+                </div>
+                <div class="swiper-slide" style="background-image: url(./assets/img/banner-3.png);">
+                    <div class="container">
+                        <h2 class="banner-title">Express auto delivery</h2>
+                        <h5 class="banner-description">We deliver any cargo from China at a fair price</h5>
+                        <a href="#calculation" class="btn btn-primary btn-lg">Calculate cost<img src="./assets/img/icon-arrow-left.svg" alt="icon-arrow"></a>
+                    </div>
+                </div>
+                <div class="swiper-slide" style="background-image: url(./assets/img/banner-4.png);">
+                    <div class="container">
+                        <h1 class="banner-title">Warehouse rental</h1>
+                        <h5 class="banner-description">Purchase and delivery of goods from Chinese trading platforms.</h5>
+                        <a href="#calculation" class="btn btn-primary btn-lg">Calculate cost<img src="./assets/img/icon-arrow-left.svg" alt="icon-arrow"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-banner-arrow">
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </section>
+
+        <section id="calculation" class="calculation">
+            <div class="container">
+                <div class="template-title template-title_case-3">
+                    <h2>Get a quote for shipping your cargo</h2>
+                </div>
+                <form class="calculation-form">
+                    <div class="form-row">
+                        <div class="form-column">
+                            <div class="input-box">
+                                <label for="product-category">Product category:</label>
+                                <select id="product-category">
+                                    <option value="1">Heavy</option>
+                                    <option value="2">Average</option>
+                                    <option value="3">Easy</option>
+                                </select>
+                            </div>
+                            <div class="input-box">
+                                <label for="cargo-weight">Cargo weight (kg):</label>
+                                <input id="cargo-weight" name="cargo-weight" type="number" placeholder="Enter weight" inputmode="numeric" required>
+                            </div>
+                        </div>
+                        <div class="form-column">
+                            <div class="input-box">
+                                <label for="cargo-cost">Cargo cost:</label>
+                                <input id="cargo-cost" name="cargo-cost" type="number" placeholder="Enter price" inputmode="numeric" required>
+                            </div>
+                            <div class="input-box">
+                                <label for="cargo-volume">Cargo volume (m3):</label>
+                                <input id="cargo-volume" name="cargo-volume" type="number" placeholder="Enter volume" inputmode="decimal" required>
+                            </div>
+                        </div>
+                        <div class="form-column">
+                            <div class="input-box">
+                                <input id="insurance" type="checkbox">
+                                <label for="insurance">Insurance</label>
+                            </div>
+                            <div class="input-box">
+                                <input id="customs-clearance" type="checkbox">
+                                <label for="customs-clearance">Customs clearance</label>
+                            </div>
+                        </div>
+                        <div class="form-column">
+                            <div class="input-box">
+                                <label for="HS-code">HS code</label>
+                                <input id="HS-code" name="hs-code" type="text" placeholder="Enter code" inputmode="text" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-box">
+                            <div class="file-name"></div>
+                            <input id="calculation-file" type="file">
+                            <label for="calculation-file">Upload product photo</label>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-lg btn-primary">Next step<img src="./assets/img/icon-arrow-left.svg" alt="arrow"></button>
+                </form>
+                <img src="assets/img/calculation-person.png" class="calculation-img" alt="person">
+            </div>
+        </section>
+
+        <section class="advantages bg-accent">
+            <div class="container">
+                <div class="template-title">
+                    <h2>Why choose us?</h2>
+                </div>
+                <div id="advantages" class="swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="advantage">
+                                <div class="advantage_img-box">
+                                    <img src="./assets/img/advantage-1.svg" class="advantag_img" alt="advantage-1">
+                                </div>
+                                <h6 class="advantage_title">Customs clearance of cargo</h6>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="advantage">
+                                <div class="advantage_img-box">
+                                    <img src="./assets/img/advantage-2.svg" class="advantag_img" alt="advantage-2">
+                                </div>
+                                <h6 class="advantage_title">Cargo insurance</h6>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="advantage">
+                                <div class="advantage_img-box">
+                                    <img src="./assets/img/advantage-3.svg" class="advantag_img" alt="advantage-3">
+                                </div>
+                                <h6 class="advantage_title">Checking goods for defects</h6>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="advantage">
+                                <div class="advantage_img-box">
+                                    <img src="./assets/img/advantage-4.svg" class="advantag_img" alt="advantage-4">
+                                </div>
+                                <h6 class="advantage_title">Delivery to any city in Ukraine</h6>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="advantage">
+                                <div class="advantage_img-box">
+                                    <img src="./assets/img/advantage-5.svg" class="advantag_img" alt="advantage-5">
+                                </div>
+                                <h6 class="advantage_title">Consolidation in warehouse</h6>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="advantage">
+                                <div class="advantage_img-box">
+                                    <img src="./assets/img/advantage-6.svg" class="advantag_img" alt="advantage-6">
+                                </div>
+                                <h6 class="advantage_title">Responsible storage of cargo</h6>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="advantage">
+                                <div class="advantage_img-box">
+                                    <img src="./assets/img/advantage-7.svg" class="advantag_img" alt="advantage-7">
+                                </div>
+                                <h6 class="advantage_title">Help in paying for goods</h6>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="advantage">
+                                <div class="advantage_img-box">
+                                    <img src="./assets/img/advantage-1.svg" class="advantag_img" alt="advantage-8">
+                                </div>
+                                <h6 class="advantage_title">Packing, repacking, palletizing of cargo</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="delivery">
+            <div class="container">
+                <div class="template-title">
+                    <h2>Options for cargo delivery from China</h2>
+                </div>
+                <div class="template-carousel">
+                    <div id="delivery" class="swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="card">
+                                    <div class="card_img-box" role="img" aria-label="Description of the overall image">
+                                        <img src="./assets/img/delivery-1.png" class="card-img-top" alt="delivery">
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Auto - normal</h5>
+                                        <ul class="card_options-list">
+                                            <li class="card_options-item">
+                                                <img src="./assets/img/icon-calendar.svg" alt="calendar">9-15 days
+                                            </li>
+                                            <li class="card_options-item">
+                                                <img src="./assets/img/icon-box.svg" alt="box">from 5 kg
+                                            </li>
+                                        </ul>
+                                        <div class="card_price">
+                                            <span>from</span>
+                                            <strong>2,5</strong>
+                                            <span>$/kg</span>
+                                        </div>
+                                        <div class="card_btn-row">
+                                            <a href="#" class="btn btn-sm btn-primary">Leave a request</a>
+                                            <a href="#" class="btn btn-sm btn-secondary">More details</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="card">
+                                    <div class="card_img-box" role="img" aria-label="Description of the overall image">
+                                        <img src="./assets/img/delivery-4.png" class="card-img-top" alt="delivery">
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Auto - accelerated</h5>
+                                        <ul class="card_options-list">
+                                            <li class="card_options-item">
+                                                <img src="./assets/img/icon-calendar.svg" alt="calendar">9-15 days
+                                            </li>
+                                            <li class="card_options-item">
+                                                <img src="./assets/img/icon-box.svg" alt="box">from 5 kg
+                                            </li>
+                                        </ul>
+                                        <div class="card_price">
+                                            <span>from</span>
+                                            <strong>2,5</strong>
+                                            <span>$/kg</span>
+                                        </div>
+                                        <div class="card_btn-row">
+                                            <a href="#" class="btn btn-sm btn-primary">Leave a request</a>
+                                            <a href="#" class="btn btn-sm btn-secondary">More details</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="card">
+                                    <div class="card_img-box" role="img" aria-label="Description of the overall image">
+                                        <img src="./assets/img/delivery-3.png" class="card-img-top" alt="delivery">
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Railway</h5>
+                                        <ul class="card_options-list">
+                                            <li class="card_options-item">
+                                                <img src="./assets/img/icon-calendar.svg" alt="calendar">9-15 days
+                                            </li>
+                                            <li class="card_options-item">
+                                                <img src="./assets/img/icon-box.svg" alt="box">from 5 kg
+                                            </li>
+                                        </ul>
+                                        <div class="card_price">
+                                            <span>from</span>
+                                            <strong>1,5</strong>
+                                            <span>$/kg</span>
+                                        </div>
+                                        <div class="card_btn-row">
+                                            <a href="#" class="btn btn-sm btn-primary">Leave a request</a>
+                                            <a href="#" class="btn btn-sm btn-secondary">More details</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="card">
+                                    <div class="card_img-box" role="img" aria-label="Description of the overall image">
+                                        <img src="./assets/img/delivery-2.png" class="card-img-top" alt="delivery">
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Sea</h5>
+                                        <ul class="card_options-list">
+                                            <li class="card_options-item">
+                                                <img src="./assets/img/icon-calendar.svg" alt="calendar">9-15 days
+                                            </li>
+                                            <li class="card_options-item">
+                                                <img src="./assets/img/icon-box.svg" alt="box">from 5 kg
+                                            </li>
+                                        </ul>
+                                        <div class="card_price">
+                                            <span>from</span>
+                                            <strong>2,5</strong>
+                                            <span>$/kg</span>
+                                        </div>
+                                        <div class="card_btn-row">
+                                            <a href="#" class="btn btn-sm btn-primary">Leave a request</a>
+                                            <a href="#" class="btn btn-sm btn-secondary">More details</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="card">
+                                    <div class="card_img-box" role="img" aria-label="Description of the overall image">
+                                        <img src="./assets/img/delivery-5.png" class="card-img-top" alt="delivery">
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Air</h5>
+                                        <ul class="card_options-list">
+                                            <li class="card_options-item">
+                                                <img src="./assets/img/icon-calendar.svg" alt="calendar">9-15 days
+                                            </li>
+                                            <li class="card_options-item">
+                                                <img src="./assets/img/icon-box.svg" alt="box">from 5 kg
+                                            </li>
+                                        </ul>
+                                        <div class="card_price">
+                                            <span>from</span>
+                                            <strong>3,5</strong>
+                                            <span>$/kg</span>
+                                        </div>
+                                        <div class="card_btn-row">
+                                            <a href="#" class="btn btn-sm btn-primary">Leave a request</a>
+                                            <a href="#" class="btn btn-sm btn-secondary">More details</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                    <div class="swiper-arrow-container">
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services bg-accent">
+            <div class="container">
+                <div class="template-title">
+                    <h2>Services</h2>
+                </div>
+                <div class="template-carousel">
+                    <div class="swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="card card_services" style="background-image: url(./assets/img/services-1.png);">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Redemption of goods</h5>
+                                        <p class="card-text">The company is a full range of logistics services for the delivery of goods from China to Ukraine - consolidated cargo and whole consignments, TaoBao intermediary services, CARGO China-Ukraine</p>
+                                        <div class="card_btn-row">
+                                            <a href="#" class="btn btn-sm btn-secondary">More details</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="card card_services" style="background-image: url(./assets/img/services-2.png);">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Cargo insurance</h5>
+                                        <p class="card-text">The company is a full range of logistics services for the delivery of goods from China to Ukraine - consolidated cargo and whole consignments, TaoBao intermediary services, CARGO China-Ukraine.</p>
+                                        <div class="card_btn-row">
+                                            <a href="#" class="btn btn-sm btn-secondary">More details</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="card card_services" style="background-image: url(./assets/img/services-3.png);">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Warehouse rental</h5>
+                                        <p class="card-text">The company is a full range of logistics services for the delivery of goods from China to Ukraine - consolidated cargo and whole consignments, TaoBao intermediary services, CARGO China-Ukraine</p>
+                                        <div class="card_btn-row">
+                                            <a href="#" class="btn btn-sm btn-secondary">More details</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="card card_services" style="background-image: url(./assets/img/services-4.png);">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Transfer of funds</h5>
+                                        <p class="card-text">The company is a full range of logistics services for the delivery of goods from China to Ukraine - consolidated cargo and whole consignments, TaoBao intermediary services, CARGO China-Ukraine</p>
+                                        <div class="card_btn-row">
+                                            <a href="#" class="btn btn-sm btn-secondary">More details</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination">
+                    </div>
+                    <div class="swiper-arrow-container">
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about__text">
+                    <div class="template-title template-title_case-2">
+                        <h2>About the company</h2>
+                    </div>
+                    <p>Asia Cargo Company is a full range of logistics services for cargo delivery from China to Ukraine - consolidated cargo and whole consignments, TaoBao intermediary services, CARGO China-Ukraine. For your convenience, there are rates for light and heavy cube. We have been working on the market for more than 4 years, and the company's managers have been engaged in logistics for more than 11 years.</p>
+                    <p>We strive to provide our customers with the best delivery conditions and the best service. By choosing us, you choose quality delivery at the best price and in the best time! See for yourself!</p>
+                </div>
+                <div class="about__img-box">
+                    <img src="./assets/img/about.png" alt="about">
+                </div>
+            </div>
+        </section>
+
+        <section class="questions">
+            <div class="container">
+                <div class="template-title">
+                    <h2>Frequently asked questions</h2>
+                </div>
+                <div class="questions__row">
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        How are shipping costs calculated?
+      </button>
+                    </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    In order to start cooperation, it is necessary to register the cargo, indicating information about the contents of the cargo, its cost and quantity. And also attaching photographs to the application.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingTwo">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+      How is payment for cargo delivery made?
+      </button>
+                    </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    Payment in cash or by bank transfer, including bank cards and electronic wallets.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+         How is payment for cargo delivery made?
+      </button>
+                    </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    We provide such a service, we can take payment for goods in China on ourselves. If you do not have a foreign currency account, you can pay for the goods in hryvnia to our account.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingFour">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+      Is it possible to pay for goods to the supplier through you?
+      </button>
+                  </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    Yes, we provide such a service, we can take payment for the goods in China on ourselves. If you do not have a foreign currency account, you can pay for the goods in hryvnia to our account.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingFive">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+        What is special about CARGO delivery from China?
+      </button>
+               </h2>
+                            <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    Cargo delivery from China is a service in which a logistics company takes on all stages of cargo transportation, including customs clearance, for a fixed price per kilogram or volume of cargo.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingSix">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+         What is the delivery time from China?
+      </button>
+               </h2>
+                            <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    Delivery time from China to Ukraine depends on the chosen method of transportation. On average, air delivery takes from 2 to 15 days, sea delivery - from 45 to 60 days, and railway delivery - about 40 days.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="questions-form">
+                        <h3 class="questions-form__title">Still have questions?</h3>
+                        <h6 class="questions-form__subtitle">Leave a request and our manager will answer you shortly</h6>
+                        <div class="input-box">
+                            <input id="name" type="text" placeholder="Name*" inputmode="text">
+                        </div>
+                        <div class="input-box">
+                            <input id="telephone" type="number" placeholder="Telephone*" inputmode="numeric">
+                        </div>
+                        <div class="input-box">
+                            <input id="email" type="email" placeholder="E-mail" inputmode="text">
+                        </div>
+                        <div class="input-box">
+                            <textarea id="question" placeholder="Your question"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-lg btn-primary">Send request <img src="./assets/img/icon-arrow-left.svg" alt="arrow"></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <section id="partnership" class="partnership bg-accent">
+            <div class="container">
+                <div class="template-title">
+                    <h2>Ready to collaborate?</h2>
+                    <h3>Register your cargo!</h3>
+                </div>
+                <div class="partnership__content">
+                    <div class="partnership__content-item">
+                        <p>• In order to start cooperation, it is necessary to register the cargo, indicating information about the contents of the cargo, its cost and quantity. And also attaching photographs to the application.</p>
+                        <p>• If you need to check the goods for compliance with the quantity, then when registering the cargo on our website, indicate this in the "Note" column. This service is paid and amounts to 3 yuan per item in the order. Any additional cargo checks are discussed individually, including their cost.</p>
+                        <p>• Before sending the cargo to our warehouse in China, be sure to make a mark with your order number on our website for each outer box so that we can identify your cargo. If you are unable to do this yourself, then ask your supplier about it.</p>
+                    </div>
+                    <div class="partnership__content-item order-mobile-negative">
+                        <img src="./assets/img/partnership-1.png" alt="partnership">
+                    </div>
+                    <div class="partnership__content-item">
+                        <img src="./assets/img/partnership-2.png" alt="partnership">
+                    </div>
+                    <div class="partnership__content-item">
+                        <p>• After sending the cargo to our warehouse in China, you must specify the tracking number for tracking parcels in China for each item in the order. You can enter the tracking number on the order page. The tracking number is another measure for identifying your cargo in our warehouse.</p>
+                        <p>• If you have processed the cargo according to our instructions and done everything correctly, then upon receipt of your cargo at the warehouse in China, the order status will change to "In warehouse".</p>
+                        <p>• When the cargo arrives at the warehouse and the order status changes, you will receive a notification to the email address you specified during registration. The letter will contain up-to-date information on the order, including the date of receipt, order number, and further steps for its processing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <section class="container">
+                <div class="container__footer">
+                    <div class="footer__element">
+                        <img src="assets/img/footer-line.png" alt="">
+                    </div>
+                    <div class="content">
+                        <div id="contacts" class="footer__brand">
+                            <a href="#" class="footer__logo"><img src="assets/img/logo.svg" alt="logo"></a>
+                            <p class="footer__phone">8(800)600-18-69</p>
+                            <a href="mailto:info@cargoasia.info" class="footer__email">info@cargoasia.info</a>
+                            <p class="footer__address">
+                                Адрес в Китае: <br> 浙江省金华市义乌市后宅街道洪华小区5
+                                <br> 栋一单元一楼RT789库房 高建军 电话
+                            </p>
+                            <p class="footer__phone-cn">15966660379</p>
+                            <div class="footer__socials">
+                                <a href="#"><img src="assets/img/icon-instagram.svg" alt="instagram"></a>
+                                <a href="#"><img src="assets/img/icon-telegram.svg" alt="telegram"></a>
+                            </div>
+                        </div>
+                        <div class="footer__navigation">
+                            <div class="footer__nav">
+                                <h4 class="footer__title">Cargo transportation</h4>
+                                <ul class="footer__list">
+                                    <li><a href="#calculation">Prices and terms</a></li>
+                                    <li><a href="#services">Services</a></li>
+                                    <li><a href="#about">About the company</a></li>
+                                    <li><a href="#contacts">Contacts</a></li>
+                                    <li><a href="#calculation">Register the cargo</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer__nav">
+                                <h4 class="footer__title">Services</h4>
+                                <ul class="footer__list">
+                                    <li><a href="#services">Redemption of goods</a></li>
+                                    <li><a href="#services">Cargo insurance</a></li>
+                                    <li><a href="#services">Warehouse rental</a></li>
+                                    <li><a href="#services">Transfer of funds</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer__nav">
+                                <h4 class="footer__title">Information</h4>
+                                <ul class="footer__list">
+                                    <li><a href="#">Reviews</a></li>
+                                    <li><a href="#">Cargo requirements</a></li>
+                                    <li><a href="#">Offer Agreement</a></li>
+                                    <li><a href="#">How to conclude an agreement</a></li>
+                                    <li><a href="#">Payment methods for services</a></li>
+                                    <li><a href="#">Documents</a></li>
+                                    <li><a href="#">Articles</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <script src="assets/js/bootstrap.bundle.min.js"></script>
+                <script src="assets/js/swiper-bundle.min.js"></script>
+                <script src="assets/js/nice-select2.js"></script>
+                <script src="assets/js/custom.js"></script>
+            </section>
+        </footer>
+
+    </main>
